@@ -2,7 +2,7 @@ export function initHealthTabs() {
   const tabs = document.querySelectorAll(".tab");
   const contents = document.querySelectorAll(".tab-content");
 
-
+ 
   //===================== B U T T O N S ===============================================
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => {
